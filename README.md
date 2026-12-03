@@ -23,6 +23,7 @@ In Labs 1, 2 and 4 you **create the files yourself** (the `.tf` files and, in La
 block at a time from the guide, reading what each block does. Branches: `start`
 (you create the files) and `final` (all files done, for checking or catching up).
 
+
 ## Before the workshop (at home, not on venue Wi-Fi)
 
 | Tool | Check |
@@ -32,6 +33,10 @@ block at a time from the guide, reading what each block does. Branches: `start`
 | Terraform 1.10 or newer | `terraform -version` |
 | AWS CLI v2 | `aws --version` |
 | VS Code + HashiCorp Terraform extension | |
+
+You also need to login via git cli
+- install git cli https://cli.github.com/
+if u have git cli installed run in the terminal -> gh auth login
 
 Then clone this repo and install the app's packages:
 
